@@ -36,7 +36,7 @@ import json
 config = {
     "location": "server",
     "N_cpus": 16,
-    "mass_cut": 6.75e9,     # same as the fid / DF / alpha runs
+    "mass_cut": 7.75e10,    # same as fid.h5 (smallest surviving subhalo in its SHMF = 7.75e10)
     "evo_seed": 42,         # np.random seed for SubEvo (per tree: evo_seed + tree index)
     "rng_seed": 42,         # compute_concentration rng (fixed-seed convention)
     "c_true": "zhao",       # compute_concentration: "zhao" = the tree's OWN host c, i.e. Ludlow here
@@ -50,7 +50,7 @@ if config["location"] == "server":
         "unevo_dir": "/netb/vdbosch/jsm99/data/bolshoi_rep/",
         "fid_dir": "/netb/vdbosch/jsm99/data/bolshoi_rep/fid/",
         "out_dir": "/netb/vdbosch/jsm99/data/bolshoi_rep/ludlow/",
-        "save_name": "/home/jsm99/data/mass_spec/bolshoi_rep/ludlow",
+        "save_name": "/home/jsm99/data/mass_spec_zhao/bolshoi_rep/ludlow",
     })
 
 # Write the configuration to a JSON file

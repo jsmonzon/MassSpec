@@ -47,6 +47,10 @@ def process_file(file_i):
 
 if __name__ == "__main__":
 
+    # fail fast on a bad output path instead of after processing every tree
+    if not os.path.isdir(os.path.dirname(save_name)):
+        sys.exit(f"output directory {os.path.dirname(save_name)} does not exist -- fix save_name in master.py")
+
     print(f"processing {Ntrees} evolved trees in {datadir} -> {save_name}.h5", flush=True)
     t_start = time.time()
     results = []
